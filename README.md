@@ -26,9 +26,23 @@ The motivation of the hivex suite is to provide advanced reinforcement learning 
 | <a href="https://github.com/hivex-research/hivex-environments/blob/main/environments/Hivex_OceanPlasticCollection/"><img src="https://github.com/hivex-research/hivex/blob/main/docs/images/OPC_thumb.jpg" height="auto" width="300" style="border-radius:10px" alt="Ocean Plastic Collection"></a> | Ocean Plastic Collection | <code>OceanPlasticCollection</code> | <code>4</code> | <code>-</code> |
 | <a href="https://github.com/hivex-research/hivex-environments/blob/main/environments/Hivex_AerialWildfireSuppression/"><img src="https://github.com/hivex-research/hivex/blob/main/docs/images/AWS_thumb.jpg" height="auto" width="300" style="border-radius:10px" alt="Aerial Wildfire Suppression"></a> | Aerial Wildfire Suppression | <code>AerialWildFireSuppression</code> | <code>9</code> | <code>10</code> |
 
+## Versions
+
+The players are published as [releases](https://github.com/hivex-research/hivex-environments/releases) of this repository, one per environment and version: release `<Name>-v<version>` holds `Hivex_<Name>_win.zip` and `Hivex_<Name>_linux.zip`, each a folder `Hivex_<Name>_<os>/` with the player inside. Version `0.0.0` is the players published in November 2024 (Unity 2021.3, ML-Agents release 19); from `1.0.0` on they are built by the Unity projects' GitHub workflows (Unity 6, ML-Agents 4.1) when a version tag is pushed.
+
+The [hivex](https://github.com/hivex-research/hivex) package downloads the version a training config names:
+
+```python
+from hivex.environments import environment_path
+
+folder = environment_path("DroneBasedReforestation", "1.0.0")  # fetched into ~/.hivex/environments on first use
+```
+
 ## How to use the registry (optional):
 
 https://unity-technologies.github.io/ml-agents/Unity-Environment-Registry/
+
+The registry file always points at the latest release of each environment.
 
 ```python
 from mlagents_envs.registry import UnityEnvRegistry
@@ -36,7 +50,7 @@ from mlagents_envs.registry import UnityEnvRegistry
 registry = UnityEnvRegistry()
 registry.register_from_yaml("https://raw.githubusercontent.com/hivex-research/hivex-environments/main/hivex_environment_registry.yaml")
 # Available tags are:
-# WindFarmControl, WildfireResourceManagement, DroneBasedReforestation, OceanPlasticCollection, AerialWildFireSuppression
+# WindFarmControl, WildfireResourceManagement, DroneBasedReforestation, OceanPlasticCollection, AerialWildfireSuppression
 env = registry["environment_tag"].make()
 ```
 
