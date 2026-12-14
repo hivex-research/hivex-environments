@@ -11,7 +11,7 @@ The motivation of the hivex suite is to provide advanced reinforcement learning 
 - Download available [HIVEX Environments](https://github.com/hivex-research/hivex-environments)
 - Reproducing HIVEX baselines results: [Train-Test-Pipeline Script](https://github.com/hivex-research/hivex/blob/main/src/hivex/training/baseline/ml_agents/train_test_pipeline.py)
 - Additional frameworks: [Training Examples](https://github.com/hivex-research/hivex/tree/main/src/hivex/training/examples)
-- [HIVEX Leaderboard](https://huggingface.co/spaces/hivex-research/hivex-leaderboard) on Huggingface 🤗
+- HIVEX Leaderboard: offline while the environments are reworked; it returns with the next release
 - [HIVEX result plots](https://github.com/hivex-research/hivex-results) on GitHub :octocat:
 - Paper: [ICLR](https://openreview.net/pdf?id=ySmovxuDMi), [Extended Version](https://arxiv.org/abs/2501.04180)
 - Spotlight [oral](https://iclr.cc/virtual/2025/36914) at ICLR 2025 Workshop on Tackling Climate Change with Machine Learning: Data-Centric Approaches in ML for Climate Action.
