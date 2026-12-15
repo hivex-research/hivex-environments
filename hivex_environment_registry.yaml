@@ -1,31 +1,32 @@
 environments:
-  - WindFarmControl:
-      expected_reward: 0.0
-      description: <description-of-the-environment>
-      linux_url: "https://github.com/hivex-research/hivex-environments/releases/download/WindFarmControl-v0.0.0/Hivex_WindFarmControl_linux.zip"
-      darwin_url: ""
-      win_url: "https://github.com/hivex-research/hivex-environments/releases/download/WindFarmControl-v0.0.0/Hivex_WindFarmControl_win.zip"
-  - WildfireResourceManagement:
-      expected_reward: 0.0
-      description: <description-of-the-environment>
-      linux_url: "https://github.com/hivex-research/hivex-environments/releases/download/WildfireResourceManagement-v0.0.0/Hivex_WildfireResourceManagement_linux.zip"
-      darwin_url: ""
-      win_url: "https://github.com/hivex-research/hivex-environments/releases/download/WildfireResourceManagement-v0.0.0/Hivex_WildfireResourceManagement_win.zip"
-  - DroneBasedReforestation:
-      expected_reward: 0.0
-      description: <description-of-the-environment>
-      linux_url: "https://github.com/hivex-research/hivex-environments/releases/download/DroneBasedReforestation-v0.0.0/Hivex_DroneBasedReforestation_linux.zip"
-      darwin_url: ""
-      win_url: "https://github.com/hivex-research/hivex-environments/releases/download/DroneBasedReforestation-v0.0.0/Hivex_DroneBasedReforestation_win.zip"
-  - OceanPlasticCollection:
-      expected_reward: 0.0
-      description: <description-of-the-environment>
-      linux_url: "https://github.com/hivex-research/hivex-environments/releases/download/OceanPlasticCollection-v0.0.0/Hivex_OceanPlasticCollection_linux.zip"
-      darwin_url: ""
-      win_url: "https://github.com/hivex-research/hivex-environments/releases/download/OceanPlasticCollection-v0.0.0/Hivex_OceanPlasticCollection_win.zip"
-  - AerialWildfireSuppression:
-      expected_reward: 0.0
-      description: ""
-      linux_url: "https://github.com/hivex-research/hivex-environments/releases/download/AerialWildfireSuppression-v0.0.0/Hivex_AerialWildfireSuppression_linux.zip"
-      darwin_url: ""
-      win_url: "https://github.com/hivex-research/hivex-environments/releases/download/AerialWildfireSuppression-v0.0.0/Hivex_AerialWildfireSuppression_win.zip"
+- WindFarmControl:
+    expected_reward: 0.0
+    description: Each agent yaws one turbine of a wind farm.
+    linux_url: https://github.com/hivex-research/hivex-environments/releases/download/WindFarmControl-v0.0.0/Hivex_WindFarmControl_linux.zip
+    darwin_url: ''
+    win_url: https://github.com/hivex-research/hivex-environments/releases/download/WindFarmControl-v0.0.0/Hivex_WindFarmControl_win.zip
+- WildfireResourceManagement:
+    expected_reward: 0.0
+    description: Nine agents, one per watch tower on a 3 × 3 grid, each own 1.0 units of firefighting resources that they station in steps of 0.1 at their own or their three nearest towers while a wildfire
+      moves across the terrain.
+    linux_url: https://github.com/hivex-research/hivex-environments/releases/download/WildfireResourceManagement-v0.0.0/Hivex_WildfireResourceManagement_linux.zip
+    darwin_url: ''
+    win_url: https://github.com/hivex-research/hivex-environments/releases/download/WildfireResourceManagement-v0.0.0/Hivex_WildfireResourceManagement_win.zip
+- DroneBasedReforestation:
+    expected_reward: 0.0
+    description: Three seed-pod drones replant six gaps cleared out of a forest, sharing one charging pad and a survey map.
+    linux_url: https://github.com/hivex-research/hivex-environments/releases/download/DroneBasedReforestation-v0.0.0/Hivex_DroneBasedReforestation_linux.zip
+    darwin_url: ''
+    win_url: https://github.com/hivex-research/hivex-environments/releases/download/DroneBasedReforestation-v0.0.0/Hivex_DroneBasedReforestation_win.zip
+- OceanPlasticCollection:
+    expected_reward: 0.0
+    description: Three vessels collect floating plastic from a shared Perlin-noise pollution field of 1500–2000 pieces, drawn anew every episode.
+    linux_url: https://github.com/hivex-research/hivex-environments/releases/download/OceanPlasticCollection-v0.0.0/Hivex_OceanPlasticCollection_linux.zip
+    darwin_url: ''
+    win_url: https://github.com/hivex-research/hivex-environments/releases/download/OceanPlasticCollection-v0.0.0/Hivex_OceanPlasticCollection_win.zip
+- AerialWildfireSuppression:
+    expected_reward: 0.0
+    description: Three firefighting planes drop water on three fires on a forested island.
+    linux_url: https://github.com/hivex-research/hivex-environments/releases/download/AerialWildfireSuppression-v0.0.0/Hivex_AerialWildfireSuppression_linux.zip
+    darwin_url: ''
+    win_url: https://github.com/hivex-research/hivex-environments/releases/download/AerialWildfireSuppression-v0.0.0/Hivex_AerialWildfireSuppression_win.zip
