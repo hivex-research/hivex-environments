@@ -41,8 +41,6 @@ from hivex.environments import environment_path
 folder = environment_path("DroneBasedReforestation", "0.0.0")  # fetched into ~/.hivex/environments on first use
 ```
 
-The zips under `environments/<Name>/` in this repository are the November 2024 players (Unity 2021.3, ML-Agents release 19) of the ICLR 2025 workshop version of the paper. They are kept for reference; the current paper, configs and baselines use the released players above.
-
 ## How to use the registry (optional)
 
 https://unity-technologies.github.io/ml-agents/Unity-Environment-Registry/
